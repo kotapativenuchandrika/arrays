@@ -1,0 +1,8 @@
+#include<stdio.h>
+int main()
+{
+    char rollno[] = {"25g01a05d9"};
+    printf("%s\n",rollno);
+    long long mobile[] = {7842118069};
+    printf("%lld", mobile [0]);
+}
